@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Converts video BV to/from AV for Bilibili",
   "main": "index.js",
+  "types": "index.d.ts",
   "scripts": {
     "test": "jest"
   },
